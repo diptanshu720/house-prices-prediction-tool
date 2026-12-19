@@ -47,7 +47,7 @@ print(df["locality"].nunique())
 
 features = ["area" , "bedroom_num", "bathroom_num", "balcony_num", "total_floors"]
 cutoff_high = df["price"].quantile(0.99)
-cutoff_low = df["price"].quantile(0.03)
+cutoff_low = df["price"].quantile(0.01)
 df = df[df["price"]>cutoff_low]
 df = df[df["price"]<cutoff_high]
 
